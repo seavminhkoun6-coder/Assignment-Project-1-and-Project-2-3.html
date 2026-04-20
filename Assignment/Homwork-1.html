@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+        /* កំណត់ឱ្យរូបភាពទាំងអស់បាត់សិន */
+        .M-1, .M-2, .M-3, .M-4 {
+            min-width: 500px;
+            height: 300px;
+            
+            
+        }
+
+        #AA:checked ~ .have-1 > img { 
+            display: block; 
+            transform: translateX(0px);
+            transition: all 1s;
+            
+            
+        }
+        #BB:checked ~ .have-1 > img { 
+            display: block; 
+            transform: translateX(-510px);
+            transition: all 1s;
+            
+        }
+        #CC:checked ~ .have-1 > img { 
+            display: block; 
+            transform: translateX(-1010px);
+            transition: all 1s;
+        }
+        #DD:checked ~ .have-1 > img { 
+            display: block; 
+            transform: translateX(-2010px);
+            transition: all 1s;
+
+        }
+
+        input {
+            width: 30px;
+            height: 30px;
+            position: relative;
+            top: 260px; 
+            left: 150px;
+            z-index: 800;
+            background-color: blue;
+
+        }
+
+        .have-1 {
+            overflow: hidden; 
+            display: flex;
+            width: 500px;
+            height: 300px;
+            /* margin-top: -40px; */
+            
+        }
+        img:checked{
+
+        }
+    </style>
+</head>
+<body>
+
+    <input type="radio" name="MG" id="AA" checked>
+    <input type="radio" name="MG" id="BB">
+    <input type="radio" name="MG" id="CC">
+    <input type="radio" name="MG" id="DD">
+
+    <div class="have-1">
+        <img class="M-1" src="https://www.americanmeadows.com/cdn/shop/files/Helianthus_annuus__Sunflower_Mammoth_Grey_Stripe__1_-3072x2048-8c7fb0b1-5bfc-4b91-8bfb-0f9672cb92be_dt.jpg?v=1760453140">
+        <img class="M-2" src="https://www.americanmeadows.com/cdn/shop/files/sunflower-midwest-mix-Kim_Meyers-2_dt.jpg?v=1760453574">
+        <img class="M-3" src="https://www.singaporeflorist.com.sg/cdn/shop/articles/Main_b92cd492-49f8-4532-8862-ce35fdecb269.jpg?v=1770884925&width=1100">
+        <img class="M-4" src="https://www.moananursery.com/wp-content/uploads/2023/08/1920-x-1280-2.jpg">
+    </div>
+
+</body>
+</html>
